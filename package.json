@@ -1,0 +1,19 @@
+{
+  "name": "cis3339-homework1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CIS 3339 Homework 1: Student Management System migrated to Vue 3 (Composition API), Express, and MongoDB.",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace frontend",
+    "start": "npm run start --workspace backend",
+    "dev:server": "npm run dev --workspace backend",
+    "dev:client": "npm run dev --workspace frontend"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
